@@ -1,0 +1,93 @@
+/* 
+<div class="main_card_container" style="background-image: url(<?echo esc_url($product_image[0]);?>;)">
+      <div class="card_container">
+        <div class="card_imge">
+          <?php if ($product_image): ?>
+            <img src="<?php echo esc_url($product_image[0]); ?>" alt="<?php echo esc_attr($product_name); ?>">
+          <?php endif; ?>
+        </div>
+        <div class="card_content">
+          <?php if ($product_name): ?>
+            <h6><?php echo esc_html($product_name); ?></h6>
+          <?php endif; ?>
+
+          <?php if ($product_desc): ?>
+            <p><?php echo esc_html($product_desc); ?></p>
+          <?php endif; ?>
+
+          <?php if ($product_price): ?>
+            <span class="price"><?php echo esc_html($product_price); ?> €</span>
+          <?php endif; ?>
+
+        </div>
+      </div>
+    </div>     
+ */
+
+/* === Compact product card like the screenshot === */
+.main_card_container{
+  background: #e8e2d9;                 /* light beige body */
+  border: 1px solid #d8d1c6;           /* subtle border */
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0,0,0,.08);
+  width: 100%;
+  height: auto;
+}
+
+.card_container{
+  display: flex;
+  flex-direction: column;
+  text-align: left;                     /* text left like the sample */
+}
+
+/* Image on top, fixed aspect for consistent rows */
+.card_imge img{
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;                  /* keeps cards same height */
+  object-fit: cover;
+  border-bottom: 1px solid #d8d1c6;     /* small divider */
+}
+
+/* Text block */
+.card_content{
+  padding: 10px 12px 12px;
+}
+
+/* Title bold, compact spacing */
+.card_content h6{
+  margin: 0 0 6px;
+  font-weight: 800;
+  font-size: 14px;
+  line-height: 1.2;
+  color: #3a3a3a;
+}
+
+/* Description lighter */
+.card_content p{
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.35;
+  color: #6b6f76;
+}
+
+/* Price (optional – keep subtle or hide if not needed) */
+.price{
+  display: inline-block;
+  margin-top: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #4a4a4a;
+}
+
+/* Grid you already have: just ensure cards fill well */
+.product-content{
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* mobile: 2 columns */
+  gap: 24px;
+  margin: 25px;
+}
+@media (min-width: 768px){
+  .product-content{ grid-template-columns: repeat(3, 1fr); }
+}

@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+
+
+@theme{
+  --color-base-creame: #FAF6F0;
+  --color-base-black: #2C2C2C;
+  --color-purple-dark: #8E44AD;
+  --color-primary-orange: #F39C12;
+  --color-secondary-green: #CDD07F;
+  --text-45 : 45px;
+  --text-36 : 36px;
+  --text-32 : 32px;
+  --text-24 : 24px;
+  --text-20 : 20px;
+  --text-18 : 18px;
+  --text-14 : 14px;
+  --text-12 : 12px;
+  --font-Borel: "Borel", cursive ; 
+  --font-Nunito: "Nunito", sans-serif; 
+  --font-Playpen: "Playpen Sans Deva", sans-serif; 
+
+}
+@utility tab-* {
+  tab-size: --value("inherit", "initial", "unset");
+}

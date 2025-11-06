@@ -1,0 +1,136 @@
+/*
+Theme Name: FlowIntoOne
+Author: Lin
+Version: 1.1.4
+Text Domain: flowIntoOne
+*/
+@import url('https://fonts.googleapis.com/css2?family=Borel&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Mada:wght@200..900&family=Playpen+Sans+Deva:wght@100..800&family=Playpen+Sans+Hebrew:wght@100..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&display=swap');
+
+:root {
+  --color-black: #534856;
+  --cream: #F8F4EC;  
+  --mid-1: #D6BCD8;  
+  --mid-2:#9B59B5;  
+  --violet-top:#7122B4; 
+  --orange:#F2980C;
+  --text:#F7F4ED;
+
+  --font-main: 'Playpen Sans Deva', cursive;
+  --font-Nunito: 'Nunito', sans-serif;
+  --font-Comfortaa: 'Comfortaa', sans-serif;
+  --transition-speed: 0.4s;
+  --nav-gap-desktop: 15px;
+  --nav-gap-mobile: 5rem;
+  --shadow-nav: 0 4px 16px hsla(0, 0%, 0%, 0.1);
+  
+  --padding-mobile :25px;
+
+  --section-heigh-l:500px;
+  --section-heigh-md:400px;
+  --section-heigh-sm:350px;
+
+}
+
+html {
+    overflow-x: hidden;
+}
+body {
+  overflow-x: hidden;   
+  overflow-y: auto;  
+  background-color: var( --cream);
+  height: 100%;
+}
+html, body {
+  width: 100%;
+  max-width: 100vw;
+  overflow-x: hidden;
+}
+.nav_menu_container .custom-logo-link{
+
+    width: 32px;
+    margin: 2%;
+}
+.inprogress{
+    width: 100vw;
+    height: 100vh;
+    background-color: var(--violet-top);
+    overflow: auto;
+    place-content: center;
+    text-align: center;
+    font-size: xxx-large;
+    font-weight: 600;
+    font-family: var(--font-Playpen);
+    color: var(--cream);
+}
+
+
+.custom-logo-link {
+    width: 60px;
+}
+
+.corner-line-t{
+    position: absolute;
+    top: 10%;
+    left: 60%;
+}
+
+.corner-line-t::before,
+.corner-line-t::after {
+  content: "";
+  position: absolute;
+  background-color: orange; 
+}
+
+.corner-line-t::before {
+    top: 0;
+    left: 0;
+    width: 35px;
+    height: 5px;
+}
+
+.corner-line-t::after {
+    top: 0;
+    left: 0;
+    width: 5px;
+    height: 35px;
+}
+
+.corner-line-t{
+    position: absolute;
+    top: 10%;
+    left: 60%;
+}
+
+.corner-line-b {
+    position: absolute;
+    bottom: 5%;
+    right: 5%;
+}
+
+.corner-line-b::before,
+.corner-line-b::after {
+  content: "";
+  position: absolute;
+  background-color: orange;
+}
+
+.corner-line-b::before {
+  bottom: 0;
+  right: 0;
+  width: 35px;
+  height: 5px;
+}
+
+.corner-line-b::after {
+  bottom: 0;
+  right: 0;
+  width: 5px;
+  height: 35px;
+}
+
+@media (min-width: 686px) {
+
+}
+

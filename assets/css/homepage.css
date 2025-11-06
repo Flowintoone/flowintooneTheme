@@ -1,0 +1,213 @@
+.flow-hero-section{
+  position: relative;
+  width: 100%;
+  min-height: clamp(520px, 82vh, 720px);
+}
+
+.hero-section{
+  position: relative;
+  padding: 0px 18px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 100svw;
+  min-height: clamp(30svh, 83svh, 90svh);
+  background: linear-gradient(359deg, var(--cream) 3%, var(--mid-1) 34%, var(--mid-2) 60%, var(--violet-top) 100%);  justify-content: space-evenly;
+}
+
+#fio-card-hero{
+  display: flex;
+  align-items: flex-end;
+  background-color: var(--cream);
+  justify-content: center;
+}
+
+#logo-circle {
+  position: absolute;
+  margin-bottom: -10%;
+  width: 80px;
+  height: 80px;
+  background-color: var(--cream);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 30;
+}
+
+.fio-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.fio-copy {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.fio-copy h1{
+  font-family: var(--font-Comfortaa);
+  color: var(--text);
+  font-size: xx-large;
+  text-align: left;
+}
+.fio-copy p {
+  font-family: var(--font-Nunito);
+  color: var(--text);
+  font-size: medium;
+  text-align: end;
+  font-weight: 500;
+}
+
+.hero-btn-v{
+  display: block;
+  width: fit-content;
+  padding: 6px 12px;
+  background-color: var(--cream);
+  border-radius: 2px;
+  align-self: end;
+  box-shadow: 0 2px 4px white;
+}
+
+a.hero-btn-v-a {
+  color: var(--orange);
+  font-family: var(--font-Nunito);
+  text-decoration: none;
+  font-size: medium;
+  font-weight: 600;
+}
+
+.fio-content-partner{
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.fio-content-partner .fio-copy h1 {
+  text-align: end;
+  font-size: x-large;
+  color: var(--color-purple-dark);
+  font-weight: bold;
+  font-family: var(--font-Comfortaa);
+}
+
+.fio-content-partner .fio-copy p{
+  color: #1E1E1E;
+  font-family: var(--font-Nunito);
+  font-size: medium;
+}
+
+.hero-btn-p {
+  display: block;
+  width: fit-content;
+  padding: 6px 12px;
+  background-color: var(--orange);
+  border-radius: 2px;
+  box-shadow: 0 2px 4px var(--orange);
+}
+a.hero-btn-p-a {
+  color: var(--cream);
+  background-color: var(--orange);
+  text-decoration: none;
+  font-size: medium;
+  font-weight: 600;
+}
+.fio-bubble-visitor{
+  position: absolute;
+  left: -2%;
+  top: -93px;
+}
+.fio-bubble-partner{
+    position: absolute;
+    bottom: -72%;
+    left: 58%;
+}    
+img.fio-bubble-visitor.aos-init.aos-animate {
+    position: absolute;
+    top: -45%;
+    left: -3%;
+}
+
+img.aboutus-bubble-visitor.aos-init.aos-animate {
+    position: absolute;
+}
+
+.aboutus-section{
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(180deg, #F8F4EC 0%, #D6BCD8 5%, #9B59B5 15%, #7122B4 30%, #9B59B5 50%, #F8F4EC 61%);
+  padding: 25% 5%;
+  margin: 10% 0px;
+  padding-bottom: 0;
+  margin-bottom: 0;
+}
+.aboutus-media{
+  width: 55%;
+  border-radius: 5px;
+  overflow: hidden;
+  box-shadow: 0 2px 4px white;
+  align-self: self-end;
+}
+.aboutus-gradient.aboutus-bubbles-about{
+  display: flex;
+  flex-direction: column;
+}
+.aboutus-copy{
+  font-family: var(--font-Nunito);
+  font-size: medium;
+  padding: 18px 0px;
+  text-align: center;
+}
+.aboutus-gradient{
+  color: var(--cream);
+}
+.aboutus-copy-text{
+  color: var(--cream);
+  font-family: var(--font-Comfortaa);
+  font-size: small;
+  text-align: left;
+}
+
+.aboutus-copy-text h1{
+  font-size: x-large;
+}
+.aboutus-copy-partnertext h1{
+  color: var(--violet-top);
+  text-align: center;
+  font-family: var(--font-Comfortaa);
+  font-size: x-large;
+  font-weight: 700;
+}
+.aboutus-btn{
+  background-color: var(--orange);
+  color: var(--cream);
+  padding: 4px 14px;
+  border-radius: 5px;
+  box-shadow: 0 2px 4px white;
+  float: inline-end;
+}
+.aboutus-wrap-partner {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  padding: 10% 0px;
+  gap: 40px;
+}
+img.aboutus_partner_media{
+  border-radius: 26%;
+  height: 200px;
+  width: 50%;
+  border-bottom-right-radius: 0;
+  object-fit: cover;
+  box-shadow: 0 2px 4px #fff;
+}
+img.aboutus-bubble-joinus{
+  height: 150px;
+}
+
+@media screen and (min-width: 600px) {
+  body {
+    background-color: lightblue;
+  }
+}
