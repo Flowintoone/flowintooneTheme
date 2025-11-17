@@ -16,7 +16,7 @@
 /* wrapper */
 .aboutus-wrap{
     margin: 0 auto;
-    padding: 18% 14px 24px;
+    padding: 18% 6%;
     color: var(--cream)
     line-height: 1.55;
     font-family: var(--font-Comfortaa);
@@ -119,6 +119,14 @@ img.aboutus-hero-dot{
     margin:15% 0px 5%;
     justify-items: start;
 }
+.aboutus-row h2{
+  color:var(--color-base-creame)
+}
+.aboutus-row img{
+    background: var(--color-base-creame);
+    padding: 2%;
+    border-radius: 100%;
+}
 /* avatars */
 
 .aboutus-avatar {
@@ -142,7 +150,7 @@ ul.aboutus-avatars{
 .aboutus-avatars small{font-size:12px;color:var(--muted)}
 
 .aboutus-story-text{
-
+  color:var(--color-base-creame)
 }
 .avatar-section{
     margin-top: 30px;
@@ -178,7 +186,7 @@ ul.aboutus-avatars{
        
     </div>
     <div class="aboutus-row">
-    <h2 data-aos="fade-down" data-aos-duration="2000" style="color:black;" >Come è nato il progetto</h2>
+    <h2 data-aos="fade-down" data-aos-duration="2000"  >Come è nato il progetto</h2>
           <img data-aos="zoom-in" data-aos-duration="2000" src="<?php echo esc_url( $second_chi_siamo_image )?>" alt="Flow Into One Logo">
         </div>
       <div class="aboutus-story-text">
@@ -192,57 +200,25 @@ ul.aboutus-avatars{
       </p>
     </div>
   </div>
-  <?php
-  // Get the group field (avatar_image)
-  $avatars = get_field('avatar_image'); 
-  ?>
+  <div class=" flex flex-col ">
+      <div class=" flex flex-col  ">   
+        <img data-aos="zoom-in" data-aos-duration="2000"  class=" w-26" src="https://www.flowintoone.it/wp-content/uploads/2025/09/Group-45-1.png"/>
+        <h3 data-aos="zoom-in" data-aos-duration="2500">Misione</h3>
+        <p data-aos="zoom-in" data-aos-duration="2500" >
+          Offrire agli artigiani, ai piccoli negozi e ai freelance uno spazio digitale chiaro, ordinato e credibile dove presentarsi al meglio, senza costi iniziali elevati e senza competenze tecniche.
+          Allo stesso tempo, aiutare le persone a trovare professionisti affidabili, prodotti fatti a mano e attività di qualità senza perdersi tra social, fake, troppa scelta o poca fiducia.
+        </p>
+      </div>
+      <div class=" flex flex-col ">       
+        <img class=" w-24 self-end" data-aos="zoom-in" data-aos-duration="2000"  src="https://www.flowintoone.it/wp-content/uploads/2025/08/Group-40.png"/>   
+        <h3 data-aos="zoom-in" data-aos-duration="2500">Vissione</h3>
+        <p data-aos="zoom-in" data-aos-duration="2500">
+          Creare un posto unico dove persone e artigiani si incontrano facilmente, senza confusione, senza ricerche infinite e senza bisogno di conoscere il digitale.
+          Vogliamo rendere semplice scoprire realtà autentiche, locali e affidabili, offrendo allo stesso tempo agli artigiani più visibilità, più opportunità e un modo sostenibile per crescere online.
+        </p>
+    </div>
 
-<div class="avatar-section">
-  <p class="aboutus-muted aboutus-center aboutus-mt-10">
-    Esistiamo anche grazie al loro aiuto.
-  </p>
-
-  <ul class="aboutus-avatars">
-    <?php if ($avatars): ?>
-      <li>
-        <div data-aos="flip-left" data-aos-duration="2000" class="aboutus-avatar">
-          <?php if (!empty($avatars['1_avatar']['url'])): ?>
-            <img src="<?php echo esc_url($avatars['1_avatar']['url']); ?>" 
-                 alt="<?php echo esc_attr($avatars['1_avatar']['alt'] ?? 'Linda'); ?>" />
-          <?php else: ?>
-            <span>IMG</span>
-          <?php endif; ?>
-        </div>
-        <small>Linda</small>
-      </li>
-
-      <li>
-        <div data-aos="flip-left" data-aos-duration="2500" class="aboutus-avatar">
-          <?php if (!empty($avatars['2_avatar']['url'])): ?>
-            <img src="<?php echo esc_url($avatars['2_avatar']['url']); ?>" 
-                 alt="<?php echo esc_attr($avatars['2_avatar']['alt'] ?? 'Thomas'); ?>" />
-          <?php else: ?>
-            <span>IMG</span>
-          <?php endif; ?>
-        </div>
-        <small>Thomas</small>
-      </li>
-
-      <li>
-        <div data-aos="flip-left" data-aos-duration="3000" class="aboutus-avatar">
-          <?php if (!empty($avatars['3_avatar']['url'])): ?>
-            <img src="<?php echo esc_url($avatars['3_avatar']['url']); ?>" 
-                 alt="<?php echo esc_attr($avatars['3_avatar']['alt'] ?? 'Partners'); ?>" />
-          <?php else: ?>
-            <span>IMG</span>
-          <?php endif; ?>
-        </div>
-        <small>Partners</small>
-      </li>
-    <?php endif; ?>
-  </ul>
-</div>
-
+  </div>
 
 </section>
 

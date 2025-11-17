@@ -25,7 +25,7 @@
           ));
         ?>
           <button class="menu_close bg-base-creame  " style=" border-radius: 100%;" >
-            <img  id="menu_close" class="menu_close_img" alt="menu_close" width="32px" src="https://www.flowintoone.it/wp-content/uploads/2025/07/close-circle-fill-1.png">
+            <img  id="menu_close" class="menu_close_img" alt="menu_close" width="32px" src="https://www.flowintoone.it/wp-content/uploads/2025/11/remove.png">
           </button>
       </div>
     </div>

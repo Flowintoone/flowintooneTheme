@@ -49,7 +49,7 @@ section.fio-subs { padding: 5px 0; background: var(--cream); padding-bottom: 50p
 /* Body - BASE now orange */
 .fio-sub-card__body{
   background:var(--orange); color:var(--text);
-  padding:12px;  height: 360px;
+  padding:12px;  height: 400px;
   font-family: var(--font-Comfortaa);
   font-size: 15px;
 }
@@ -162,7 +162,6 @@ section.fio-subs { padding: 5px 0; background: var(--cream); padding-bottom: 50p
       <?php endwhile; ?>
     </div>
 
-    <!-- arrows -->
     <button class="fio-subs-navbtn fio-subs-prev" type="button" aria-label="<?php esc_attr_e('Previous slide','flowintoone'); ?>"></button>
     <button class="fio-subs-navbtn fio-subs-next" type="button" aria-label="<?php esc_attr_e('Next slide','flowintoone'); ?>"></button>
 

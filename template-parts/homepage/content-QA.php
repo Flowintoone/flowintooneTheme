@@ -99,7 +99,6 @@
   <div class="top-line"></div>
   <div class="qa-card">
     <div class="qa-circle">Q&A</div>
-
     <div class="mt-6">
       <div class="qa-item">
         <h3>Cos’è FlowIntoOne?</h3>
@@ -117,13 +116,12 @@
           fatica di cercarle tra social e piattaforme dispersive.
         </p>
       </div>
-
-      <!-- Download Button -->
+      <!-- Download Button
       <a href="https://www.flowintoone.it/wp-content/uploads/2025/09/Analisi-di-Flow.pdf" 
         target="_blank" 
         class="download-btn">
         Scarica PDF
-      </a>
+      </a> -->
     </div>
   </div>
 </div>

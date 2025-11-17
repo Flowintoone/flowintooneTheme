@@ -67,7 +67,7 @@
     width: 50%;
     height: 100vh;
     padding: 8rem 2rem;
-    background-color: var( --mid-2);
+    background-color:var(--cmplz_hyperlink_color);
     box-shadow: -4px 0 var(--shadow-nav);
     z-index: 100;
   }

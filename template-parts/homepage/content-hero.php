@@ -43,7 +43,7 @@ function fio_is_video($url){
         </div>
       
       </div>
-
+      
       <div class="fio-content fio-content-partner">
           <img class="fio-bubble-visitor" data-aos="fade-up"
             data-aos-duration="3000"

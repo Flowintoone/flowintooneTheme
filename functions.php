@@ -201,6 +201,7 @@ function fio_handle_contact_form() {
     exit;
 }
 require_once get_template_directory() . '/template-helpers.php';
+
 /**
  * FLOW — Register ACF Blocks
  * Requires ACF Pro active.
@@ -233,7 +234,7 @@ add_action('acf/init', function () {
       'supports'        => ['align'=>['wide','full'],'anchor'=>true],
       'render_template' => "$dir/render.php",
     ]);
-  }
+    }
 });
 
 // (Optional) Make a default block template for the `shop` CPT
